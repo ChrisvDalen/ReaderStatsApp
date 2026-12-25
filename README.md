@@ -5,7 +5,7 @@ the browser.
 
 ## Development
 
-Requirements: Node.js 22.12 or 24 and npm 11.
+Requirements: Node.js 22.22.3+ or 24.15+ and npm 11 or 12.
 
 ```bash
 npm ci
